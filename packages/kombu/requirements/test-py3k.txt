@@ -1,4 +1,0 @@
-distribute
-nose
-nose-cover3
-coverage>=3.0
