@@ -20,6 +20,7 @@ src/django-fixture-magic
 src/django-mozilla-product-details
 src/django-piston
 src/django-statsd
+src/nuggets
 src/test-utils
 src/pystatsd
 src/raven
