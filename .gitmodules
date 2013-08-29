@@ -19,3 +19,6 @@
 [submodule "src/raven"]
 	path = src/raven
 	url = git://github.com/getsentry/raven-python.git
+[submodule "src/nuggets"]
+	path = src/nuggets
+	url = git://github.com/mozilla/nuggets.git
